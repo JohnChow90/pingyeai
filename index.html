@@ -376,6 +376,74 @@ a:hover{color:var(--fs-blue-hover)!important}
 .navbar a,.footer a{color:var(--text-secondary)!important}
 .navbar .nav-links a.active{color:var(--brand-red)!important}
 </style>
+<style>
+/* ===== 2026 年度总结置顶横幅 ===== */
+.year-recap-pin{
+  background:
+    radial-gradient(700px 180px at 8% 0%, rgba(212,180,131,.18), transparent 55%),
+    linear-gradient(135deg,#12151d 0%,#1a1a2e 52%,#16213e 100%);
+  color:#f3eee4;
+  border-bottom:1px solid rgba(212,180,131,.22);
+}
+.year-recap-pin .container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  padding-top:18px;
+  padding-bottom:18px;
+}
+.year-recap-copy{min-width:0;flex:1}
+.year-recap-kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:12px;
+  letter-spacing:.12em;
+  color:#d4b483;
+  margin-bottom:6px;
+}
+.year-recap-pin h2{
+  margin:0 0 6px;
+  font-size:clamp(1.15rem,2.4vw,1.45rem);
+  line-height:1.3;
+  color:#f3eee4;
+  overflow-wrap:anywhere;
+}
+.year-recap-pin p{
+  margin:0;
+  color:rgba(243,238,228,.74);
+  font-size:13px;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+  word-break:break-word;
+}
+.year-recap-cta{
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  min-height:42px;
+  padding:0 16px;
+  border-radius:8px;
+  background:#d4b483!important;
+  color:#1a140c!important;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:650;
+  white-space:nowrap;
+}
+.year-recap-cta:hover{background:#f0d7a8!important;color:#1a140c!important}
+@media(max-width:768px){
+  .year-recap-pin .container{
+    flex-direction:column;
+    align-items:stretch;
+    padding-top:16px;
+    padding-bottom:16px;
+  }
+  .year-recap-cta{width:100%}
+}
+</style>
 
 <!-- 飞书风格图标系统 -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -430,6 +498,17 @@ a:hover{color:var(--fs-blue-hover)!important}
 </svg>
 </head>
 <body>
+
+<aside class="year-recap-pin" aria-label="平野的 2026 年度总结">
+  <div class="container">
+    <div class="year-recap-copy">
+      <div class="year-recap-kicker">置顶 · 2026 YEAR IN REVIEW</div>
+      <h2>平野的 2026 年度总结</h2>
+      <p>947 次提交 · 18 个原创仓库 · 282 篇/条跨平台创作 · 36.9 万+总阅读播放</p>
+    </div>
+    <a class="year-recap-cta" href="/2026">查看年度总结</a>
+  </div>
+</aside>
 
 <!-- ===== Navbar ===== -->
 <nav class="navbar">
