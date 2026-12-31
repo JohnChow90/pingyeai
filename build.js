@@ -933,6 +933,7 @@ function build() {
   const now2 = new Date().toISOString().split('T')[0];
   const sitePages = [
     { url: 'https://pingyeai.cn/', priority: '1.0', changefreq: 'weekly' },
+    { url: 'https://pingyeai.cn/2026', priority: '0.9', changefreq: 'yearly' },
     { url: 'https://pingyeai.cn/ai-launch', priority: '0.9', changefreq: 'monthly' },
     { url: 'https://pingyeai.cn/models/', priority: '0.9', changefreq: 'weekly' },
     { url: 'https://pingyeai.cn/compare-ai-coding-tools', priority: '0.8', changefreq: 'monthly' },
